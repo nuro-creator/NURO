@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+  :root{--ink:#0d0c0b;--shade:#262320;--light:#f3e6cf;--glow:#ffcf8a;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px;background:var(--ink);overflow:hidden}
+  .post{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--ink)}
+  .air{position:absolute;inset:0;-webkit-mask:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201000%201000%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%20%20%3Cfilter%20id%3D%22b%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%2222%22%2F%3E%3C%2Ffilter%3E%0A%20%20%20%20%3Cpolygon%20points%3D%22960%2C-40%201040%2C40%20520%2C1000%2060%2C1000%22%20fill%3D%22white%22%20filter%3D%22url(%23b)%22%2F%3E%3C%2Fsvg%3E") 0 0/100% 100% no-repeat;
+       background:radial-gradient(circle at 100% 0%, rgba(255,214,150,.30), rgba(255,214,150,.10) 45%, rgba(255,214,150,.03) 90%)}
+  .source{position:absolute;left:100%;top:0%;width:260px;height:260px;transform:translate(-50%,-50%);
+       background:radial-gradient(circle, #fff6e6 0 6%, rgba(255,207,138,.55) 18%, rgba(255,207,138,0) 62%)}
+  .word{position:absolute;top:430px;right:-40px;white-space:nowrap;
+       font-family:Alexandria;font-weight:900;font-size:400px;line-height:1.25;letter-spacing:0}
+  .word.dim{color:var(--shade)}
+  .lit{position:absolute;inset:0;-webkit-mask:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201000%201000%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%20%20%3Cfilter%20id%3D%22b%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%229%22%2F%3E%3C%2Ffilter%3E%0A%20%20%20%20%3Cpolygon%20points%3D%22960%2C-40%201040%2C40%20520%2C1000%2060%2C1000%22%20fill%3D%22white%22%20filter%3D%22url(%23b)%22%2F%3E%3C%2Fsvg%3E") 0 0/100% 100% no-repeat}
+  .word.on{color:var(--light);text-shadow:0 0 60px rgba(255,207,138,.35)}
+  .grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:screen;
+       background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22200%22%20height%3D%22200%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20baseFrequency%3D%22.9%22%20numOctaves%3D%222%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E")}
+  .line{position:absolute;right:96px;bottom:150px;font-family:'IBM Plex Sans Arabic';font-weight:600;
+       font-size:50px;line-height:1.45;color:var(--light)}
+  .line span{display:block}
+  .line span+span{color:#b9ab95;font-weight:400}
+  .mark{position:absolute;left:96px;bottom:160px;font-family:Alexandria;font-weight:300;
+       font-size:30px;letter-spacing:.32em;color:#8a7f70;direction:ltr}
+</style></head><body><div class="post">
+  <div class="air"></div>
+  <div class="word dim">الفكرة</div>
+  <div class="lit"><div class="word on">الفكرة</div></div>
+  <div class="source"></div>
+  <div class="grain"></div>
+  <div class="line"><span>الفكرة موجودة</span><span>ينقصها الضوء.</span></div>
+  <div class="mark">NURO</div>
+</div></body></html>
